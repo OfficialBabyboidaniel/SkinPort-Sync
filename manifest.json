@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Skinport Sync",
+  "version": "1.0.0",
+  "description": "Sync Skinport sales into your Google Sheet automatically.",
+  "permissions": ["identity", "storage", "tabs"],
+  "host_permissions": [
+    "https://api.skinport.com/*",
+    "https://skinport.com/*",
+    "https://api.frankfurter.app/*",
+    "https://sheets.googleapis.com/*"
+  ],
+  "oauth2": {
+    "client_id": "650544767085-v9plrh68vrc4o4loohkhj00um5tjb2bq.apps.googleusercontent.com",
+    "scopes": ["https://www.googleapis.com/auth/spreadsheets"]
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Skinport Sync"
+  },
+  "web_accessible_resources": [{
+    "resources": ["config.js"],
+    "matches": ["<all_urls>"]
+  }]
+}
